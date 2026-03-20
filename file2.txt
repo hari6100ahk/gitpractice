@@ -1,1 +1,1 @@
-secondfile
+file2 is modified
